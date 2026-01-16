@@ -128,6 +128,7 @@ function sendOrder(id, price, age) {
     "&baladiya=" + encodeURIComponent(baladiya) +
     "&age=" + encodeURIComponent(age) +
     "&price=" + encodeURIComponent(price) +
+    "&delivery=" + encodeURIComponent(price) +
     "&t=" + Date.now();
 
   msgBox.innerHTML = "✅ تم إرسال الطلب بنجاح";
